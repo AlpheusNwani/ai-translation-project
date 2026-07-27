@@ -50,6 +50,21 @@ As a practical example, I translated a travel guide titled **"Canada Travel Tips
 
 ---
 
+## Prompt Used
+
+You are an expert multilingual translator and professional document editor.
+
+Translate the attached document from English into French / German.
+
+Requirements:
+
+- Preserve the original meaning, context and intent.
+- Maintain headings and formatting.
+- Use natural and professional language.
+- Do not summarize or omit information.
+- Produce a publication-ready translation suitable for PDF export.
+
+
 ## Project Files
 
 - Canada Travel Tips (English).pdf
